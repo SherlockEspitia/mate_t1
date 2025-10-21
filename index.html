@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 1
+    </title>
+</head>
+<body>
+    <header>
+        <h1>Tarea uno</h1>
+        <h2>Enunciado:</h2>
+        <p>
+            Desarrolla un programa en tu lenguaje de preferencia que reciba como entrada la siguiente información de un empleado:
+        </p>
+        <ul>
+            <li>Nombre del empleado</li>
+            <li>Horas trabajadas en la semana</li>
+            <li>Valor por hora trabajada</li>
+            <li>Porcentaje de retención (descuento) por seguridad social</li>
+            <li>fecha de nacimiento</li>
+        </ul>
+
+        <p>
+            El programa debe calcular y mostrar:
+        </p>
+        <ol>
+            <li>
+                Salario bruto = horas trabajadas × valor por hora
+
+            </li>
+            <li>
+                Descuento = salario bruto × (porcentaje de retención ÷ 100)
+
+            </li>
+            <li>
+                Salario neto = salario bruto - descuento
+
+            </li>
+            
+            <li>
+                Comisión = si las horas trabajadas son superiores a 40, darle una comisión del 5% por horas extras en su salario neto
+                
+            </li>
+            <li>
+                si el empleado tiene más de 50 años, hacerle una bonificación del 8.5% del Salario neto
+
+            </li>
+            <li>
+                Se deben ingresar n trabajadores, para luego calcular la nómina total de la empresa. 
+
+            </li>
+            <li>
+                Utilice BD para guardar registros
+                
+            </li>
+            <li>
+                debe tener una busqueda dinamica (ejemplo: empleados mas pagos, cumepleaños proximos)
+
+            </li>
+        </ol>
+    </header>
+
+    <main>
+
+        <form id="empleadoForm">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre">
+            <label for="horasTrabajadas">Horas trabajadas:</label>
+            <input type="number" id="horasTrabajadas" name="horasTrabajadas">
+            <label for="valorPorHora">Valor por hora:</label>
+            <input type="number" id="valorPorHora" name="valorPorHora">
+            <label for="porcentajeRetencion">Porcentaje de retención:</label>
+            <input type="number" id="porcentajeRetencion" name="porcentajeRetencion">
+            <label for="fechaNacimiento">Fecha de nacimiento:</label>
+            <input type="date" id="fechaNacimiento" name="fechaNacimiento">
+            <button type="submit">Guardar</button>
+        </form>
+
+        <table id="datos">
+            <thead>
+                
+            </thead>
+        </table>
+
+    </main>
+    <script type="module" src="app.js">
+    </script>
+</body>
+</html>
